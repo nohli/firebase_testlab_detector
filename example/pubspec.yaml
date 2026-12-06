@@ -16,7 +16,7 @@ dependencies:
 
   firebase_testlab_detector:
     path: ../
-  material_ui: ^1.11.1
+  material_ui: ^1.12.0
 
 dev_dependencies:
   integration_test:
